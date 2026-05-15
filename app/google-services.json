@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "392964015044",
+    "project_id": "aksharadeepatutor-302ee",
+    "storage_bucket": "aksharadeepatutor-302ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392964015044:android:86c3034c287284b6819a91",
+        "android_client_info": {
+          "package_name": "com.aksharadeep.tutor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK3UodYdB11ohnVegYJGJqo0hPht_ZkNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
